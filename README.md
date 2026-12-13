@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" width="100%" alt="Felipe Joseph Almeida — Full Stack Developer, AI and Automation"/>
+<img src="./assets/profile-banner.svg" width="100%" alt="Felipe Joseph S. Almeida — Full Stack Developer, AI and Automation"/>
 
 <br/>
 
