@@ -1,130 +1,80 @@
-### Hi there 👋
-<h1 align="center">🚀 I'm <strong>Felipe Joseph</strong> 🚀</h1>
-<h2 align="center">FullStack Web & Mobile Developer</h2>
+<div align="center">
 
-<p align="center" width="148%">
-  <strong>🔥 Look my portfolio for new job's freelancer 🔥</strong> 👇👇👇
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:171126,100:7c3aed&height=190&section=header&text=Felipe%20Joseph%20Almeida&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20%26%20Automation&descAlignY=63&descSize=16" width="100%" alt="Felipe Joseph Almeida — Full Stack Developer"/>
 
-<p align="center" width="148%">
-  <a href="https://portfolio-nextjs-pi-three.vercel.app/" style="font-size: 20px; font-weight: bold;">
-    👉 <strong>Click here to see my portfolio</strong> 👈
-  </a>
-</p>
+**Building intelligent software. Solving real-world problems.**
 
-<p align="center">
-<picture><img src="https://github.com/user-attachments/assets/58ce83f0-3673-4545-a591-a308ccddf2e2" width = 305px align="center"></picture><b></b>
-</p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-nextjs-pi-three.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/felipe-almeida-04/)
+[![Email](https://img.shields.io/badge/Contact-30363D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:felipealmeida0404@gmail.com)
 
-
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-<p align="center">
-  🅒🅞🅝🅝🅔🅒🅣 🅦🅘🅣🅗 🅜🅔
-   </p>
-<p align="center">
-<a href="https://api.whatsapp.com/send?phone=+55(31)984466391&text=Olá,%20gostaria%20de%20conversar!" target="_blank">
-    <img alt="" src="https://img.shields.io/badge/whatsapp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" style="vertical-align:center" />
-</a>
-<a href="https://linkedin.com/in/felipe-almeida-04" target="_blank"><img alt="" src="https://img.shields.io/badge/LinkedIn-000?logo=linkedin&logoColor=0A66C2&style=for-the-badge" style="vertical-align:center" /></a>
-</p>
-
-
-
-
-
- 
-
-  
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FelipeAlmeida010&theme=gotham&layout=compact"width="47%"/> 
-</p>
-
-<p align="center">
-<a href="https://github.com/FelipeAlmeida010?tab=repositories"><img src="https://github-readme-stats-one-bice.vercel.app/api?username=FelipeAlmeida010&theme=gotham&show_icons=true&count_private=true&hide_border=false&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR"  width="48%" alt="@FelipeAlmeida's github-readme-stats"/></a>
-<a href="https://github.com/FelipeAlmeida010?tab=stars"><img src="https://github-readme-streak-stats.herokuapp.com?user=FelipeAlmeida010&theme=gotham&hide_border=false&date_format=M%20j%5B%2C%20Y%5D"  width="48%" alt="@FA's github-readme-streak-stats"/></a>
-</p>
-
-<br/>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<!--
-**FelipeAlmeida010/FelipeALmeida010** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-
-- 🔭 I’m currently working on: JavaScript
-- 🌱 I’m currently learning: Development Web
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with: First Job in Web Development
-- 💬 Ask me about: Programming Services
-- 📫 How to reach me: felipealmeida@gmail.com or https://www.linkedin.com/in/felipe-almeida-04/
-- 😄 Pronouns: Him his
-
-
-
--->
-
-
-
-
-## Main Stacks
-<div style="display: flex; gap: 8px; align-items: center; flex-wrap:wrap;">
-  <img alt="Felipe-Js" height="50" width="60" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img alt="Felipe-ts" height="50" width="60" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg">
-  <img alt="Felipe-React" height="50" width="60" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img alt="Felipe-HTML" height="50" width="60" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img alt="Felipe-CSS" height="50" width="60" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
 </div>
-<br>
 
-## Learning
+## 01 — About me
 
-<div style="display: flex; gap: 8px; align-items: center; flex-wrap:wrap;"><br>
-  <img alt="Antonio-node" height="50" width="60" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg">
-  <img alt="Felipe-redux" height="50" width="60" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg">
-  <img alt="Felipe-mongo" height="50" width="60" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg">
-  <img alt="Felipe-mysql" height="50" width="60" src="https://icongr.am/devicon/mysql-original.svg?size=128&color=currentColor">
-  <img alt="Felipe-express" height="50" width="60" src="https://icongr.am/devicon/express-original.svg?size=128&color=83cd29">
+I'm a Brazilian Full Stack Developer focused on modern web and mobile applications, intelligent automation and practical software solutions. I enjoy connecting intuitive interfaces with reliable backend services, transforming business requirements into working products.
+
+My current focus is building end-to-end applications that combine AI-assisted workflows, persistent data, browser automation and human oversight.
+
+## 02 — Technology stack
+
+| Area | Technologies |
+| :--- | :--- |
+| Frontend | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss) |
+| Mobile | ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react) |
+| Backend & data | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma) · REST APIs |
+| Automation & tools | ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github) |
+
+## 03 — Engineering focus
+
+| Full Stack Engineering | AI & Automation |
+| :--- | :--- |
+| Responsive interfaces and reusable components | AI-assisted workflows and agent orchestration |
+| API integration and relational data modeling | Browser automation and event monitoring |
+| Version control, testing and containerized environments | Human oversight, duplicate prevention and execution safeguards |
+
+## 04 — Selected projects
+
+| Project | Overview |
+| :--- | :--- |
+| **FreelaRadar & ARGOS** · Private | Opportunity management and AI-assisted commercial workflow automation. Source code is private. |
+| [**Developer Portfolio**](https://github.com/FelipeAlmeida010/portfolio-nextjs) | Personal developer portfolio built with Next.js. |
+| [**Delivery App**](https://github.com/FelipeAlmeida010/App-delivery-React-Native) | Mobile application development with React Native. |
+| [**React + Leaflet**](https://github.com/FelipeAlmeida010/FrontEnd-com-React-Leaflet) | Frontend development with interactive mapping. |
+| [**Movie Search**](https://github.com/FelipeAlmeida010/Buscador-Filmes-Next-Js) | Movie search application using Next.js. |
+
+[Explore my repositories →](https://github.com/FelipeAlmeida010?tab=repositories)
+
+## 05 — GitHub activity
+
+<div align="center">
+
+<a href="https://github.com/FelipeAlmeida010?tab=repositories"><img width="48%" src="https://github-readme-stats.vercel.app/api?username=FelipeAlmeida010&show_icons=true&theme=transparent&title_color=a78bfa&icon_color=8b5cf6&text_color=8b949e&border_color=30363d" alt="GitHub statistics"/></a>
+<a href="https://github.com/FelipeAlmeida010?tab=repositories"><img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FelipeAlmeida010&layout=compact&theme=transparent&title_color=a78bfa&text_color=8b949e&border_color=30363d" alt="Repository language statistics"/></a>
+
+[View my contribution history](https://github.com/FelipeAlmeida010)
+
 </div>
-<br>
 
+## 06 — Let's connect
 
-## Contact Me
- <br>  
- <div> 
-  <a href = "mailto:felipealmeida0404@gmail.com">
-    <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank">
-  </a>
-  <a href="https://www.linkedin.com/in/felipe-almeida-04/" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank">
-  </a> 
+I'm interested in software development opportunities, freelance projects and collaborations involving web applications, mobile development and intelligent automation.
+
+**Based in Brazil · Open to remote collaboration**
+
+[Portfolio](https://portfolio-nextjs-pi-three.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/felipe-almeida-04/) · [Email](mailto:felipealmeida0404@gmail.com)
+
+<details>
+<summary>🇧🇷 Sobre mim em português</summary>
+
+Sou desenvolvedor Full Stack brasileiro, com foco em aplicações web e mobile, integração de APIs, automação de processos e soluções com inteligência artificial. Busco transformar necessidades reais de negócio em software funcional, com atenção à experiência do usuário, à confiabilidade e à manutenção do código.
+
+</details>
+
+<div align="center">
+
+*Turning complex problems into simple, intelligent solutions.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:171126,100:7c3aed&height=90&section=footer" width="100%" alt=""/>
+
 </div>
-<br>
